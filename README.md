@@ -5,7 +5,7 @@ R&D software where sensors, data and algorithms meet: state estimation, control,
 embedded real-time systems and machine learning. I write Python and C++17, take
 algorithms from simulation to hardware, and back results with measurements, tests and CI.
 
-## IMU attitude sensing and monitoring stack
+## IMU Attitude Pipeline: Estimation, Control, Telemetry and Fault Detection
 
 One IMU pipeline, built in five stages. Each stage is a separate repository with its
 own tests and GitHub Actions CI, and each one builds on the previous one.
